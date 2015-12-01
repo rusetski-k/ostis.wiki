@@ -1,8 +1,10 @@
 # Краткая инструкция для Windows
 ## Порядок действий
 1. Перед сборкой нужно скачать и установить, если еще отсутствуют:
-    * Visual Studio 2013.5 Community (около 5 Гб) https://go.microsoft.com/fwlink/?LinkId=532496&type=ISO&clcid=0x409
-    * Qt 5.5 x64 под msvc2013 (около 1 Гб) http://download.qt.io/official_releases/qt/5.5/5.5.1/qt-opensource-windows-x86-msvc2013_64-5.5.1.exe  
+    * Visual Studio 2013.5 Community (около 5 Гб)  
+        https://go.microsoft.com/fwlink/?LinkId=532496&type=ISO&clcid=0x409
+    * Qt 5.5 x64 под msvc2013 (около 1 Гб)  
+        http://download.qt.io/official_releases/qt/5.5/5.5.1/qt-opensource-windows-x86-msvc2013_64-5.5.1.exe  
     **Внимание!** Нужно запомнить каталог установки, по умолчанию C:\Qt
 2. Скачать и распаковать архив репозитория https://github.com/ShunkevichDV/ostis/archive/master.zip (кнопка **Download ZIP**)
 3. Запустить командную строку из-под администратора
