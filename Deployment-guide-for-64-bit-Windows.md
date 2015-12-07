@@ -5,6 +5,8 @@
         https://go.microsoft.com/fwlink/?LinkId=532496&type=ISO&clcid=0x409   
     * Qt 5.5 x64 под msvc2013 (около 1 Гб)  
         http://download.qt.io/official_releases/qt/5.5/5.5.1/qt-opensource-windows-x86-msvc2013_64-5.5.1.exe  
+    * Windows Management Framework 4.0 (**только для Windows 7**; ~20 Мб)
+        https://www.microsoft.com/en-us/download/details.aspx?id=40855
 2. Скачать и распаковать архив репозитория https://github.com/ShunkevichDV/ostis/archive/master.zip (кнопка **Download ZIP**)
 3. Запустить командную строку от имени администратора
 4. Перейти в подкаталог **scripts\windows** распакованного архива
