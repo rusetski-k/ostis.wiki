@@ -20,6 +20,19 @@
 ## Запуск системы
 Из подкаталога **scripts\windows** запустить двойным щелчком скрипты **restart_sctp.cmd** и **run_scweb.cmd**
 
+## Редактирование исходных текстов БЗ
+Последнюю версию редактора исходных текстов баз знаний Knowledge Base Editor можно скачать по ссылке:
+
+https://sourceforge.net/projects/ostis/files/latest/download
+
+После установки необходимо распаковать следующий архив в папку редактора: 
+
+https://dl.dropboxusercontent.com/u/17010820/platforms.zip
+
+Может понадобиться установить Visual C++ 2013 Redistributable: 
+
+https://www.microsoft.com/en-us/download/details.aspx?id=40784 (должен был быть установлен при установке Visual Studio)
+
 ## Общие замечания
 * Скрипты сборки работают под 64-битными вариантами Windows 7/8/8.1/10
 * При установке Visual Studio следует снимать флажки для всех дополнительных компонентов
